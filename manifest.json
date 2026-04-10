@@ -1,0 +1,22 @@
+{
+  "short_name": "Dagbon Dispatch",
+  "name": "Dagbon Dispatch - Northern Region Delivery",
+  "description": "Fast delivery across Northern Region Ghana",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F0900",
+  "theme_color": "#C43D00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/C43D00/ffffff?text=DD",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/C43D00/ffffff?text=DD",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
